@@ -1,0 +1,6 @@
+.env
+session.session
+session.session-journal
+run.log
+output/
+__pycache__/
